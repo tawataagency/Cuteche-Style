@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF6F4"/>
+  <ellipse cx="200" cy="316" rx="96" ry="11" fill="#EADFD9"/>
+  <!-- Long Sleeves -->
+  <path d="M138 104C102 110 74 170 64 264L96 270C106 210 120 166 138 148Z" fill="#F6E3D7" stroke="#D1B2A1" stroke-width="2.5"/>
+  <path d="M262 104C298 110 326 170 336 264L304 270C294 210 280 166 262 148Z" fill="#F6E3D7" stroke="#D1B2A1" stroke-width="2.5"/>
+  <!-- Ribbed Crop Body -->
+  <path d="M138 104L174 96C186 116 214 116 226 96L262 104L254 252C236 260 164 260 146 252L138 104Z" fill="#FBECE3" stroke="#D1B2A1" stroke-width="2.5"/>
+  <!-- Rib lines -->
+  <line x1="164" y1="112" x2="164" y2="252" stroke="#E5CCBE" stroke-width="1.5"/>
+  <line x1="182" y1="116" x2="182" y2="255" stroke="#E5CCBE" stroke-width="1.5"/>
+  <line x1="200" y1="116" x2="200" y2="256" stroke="#E5CCBE" stroke-width="1.5"/>
+  <line x1="218" y1="116" x2="218" y2="255" stroke="#E5CCBE" stroke-width="1.5"/>
+  <line x1="236" y1="112" x2="236" y2="252" stroke="#E5CCBE" stroke-width="1.5"/>
+  <!-- Front Tie Knot -->
+  <path d="M148 242C176 236 224 236 252 242L254 255C224 262 176 262 146 255Z" fill="#F2D1C2" stroke="#D1B2A1" stroke-width="2"/>
+  <circle cx="200" cy="248" r="9" fill="#EC366B" opacity="0.82"/>
+  <path d="M194 255L178 286L192 288L200 258Z" fill="#EC366B" opacity="0.72"/>
+  <path d="M206 255L222 286L208 288L200 258Z" fill="#EC366B" opacity="0.72"/>
+</svg>

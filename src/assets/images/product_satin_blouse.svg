@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F8F5F6"/>
+  <ellipse cx="200" cy="348" rx="92" ry="12" fill="#E9DCE1"/>
+  <!-- Puff sleeves -->
+  <path d="M142 108C105 112 86 145 90 185C92 206 104 222 118 228L140 218L146 155Z" fill="#F3D6DF" stroke="#D9A7B7" stroke-width="2.5"/>
+  <path d="M258 108C295 112 314 145 310 185C308 206 296 222 282 228L260 218L254 155Z" fill="#F3D6DF" stroke="#D9A7B7" stroke-width="2.5"/>
+  <!-- Bodice -->
+  <path d="M142 106L172 95C184 114 216 114 228 95L258 106L266 295C266 304 252 312 200 312C148 312 134 304 134 295L142 106Z" fill="#FADCE6" stroke="#D9A7B7" stroke-width="2.5"/>
+  <!-- Satin sheen -->
+  <path d="M162 128C166 185 162 245 156 292" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M236 142C232 195 236 250 242 292" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <!-- Collar & Placket -->
+  <path d="M172 95L196 122L200 112L204 122L228 95" fill="#F5C6D6" stroke="#D9A7B7" stroke-width="2"/>
+  <line x1="200" y1="118" x2="200" y2="306" stroke="#D9A7B7" stroke-width="2"/>
+  <circle cx="200" cy="144" r="3.5" fill="#FFFDFD" stroke="#C98FA3" stroke-width="1.5"/>
+  <circle cx="200" cy="182" r="3.5" fill="#FFFDFD" stroke="#C98FA3" stroke-width="1.5"/>
+  <circle cx="200" cy="220" r="3.5" fill="#FFFDFD" stroke="#C98FA3" stroke-width="1.5"/>
+  <circle cx="200" cy="258" r="3.5" fill="#FFFDFD" stroke="#C98FA3" stroke-width="1.5"/>
+  <!-- Cuffs -->
+  <rect x="97" y="214" width="38" height="14" rx="5" transform="rotate(-14 97 214)" fill="#F5C6D6" stroke="#D9A7B7" stroke-width="2"/>
+  <rect x="265" y="205" width="38" height="14" rx="5" transform="rotate(14 265 205)" fill="#F5C6D6" stroke="#D9A7B7" stroke-width="2"/>
+</svg>

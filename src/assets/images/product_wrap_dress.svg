@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F8F5F7"/>
+  <ellipse cx="200" cy="352" rx="108" ry="12" fill="#E7DAE2"/>
+  <!-- Wrap Dress Flutter Sleeves -->
+  <path d="M148 84C114 90 95 118 96 150L132 162L148 122Z" fill="#C9A2C7" stroke="#9B6E9A" stroke-width="2.5"/>
+  <path d="M252 84C286 90 305 118 304 150L268 162L252 122Z" fill="#C9A2C7" stroke="#9B6E9A" stroke-width="2.5"/>
+  <!-- Skirt & Bodice -->
+  <path d="M148 82L178 72L200 132L222 72L252 82L258 188L304 334C272 342 236 346 200 346C164 346 128 342 96 334L142 188L148 82Z" fill="#D8B6D6" stroke="#9B6E9A" stroke-width="2.5"/>
+  <!-- Wrap V-Neck Overlap -->
+  <path d="M178 72L232 186" stroke="#9B6E9A" stroke-width="2.2"/>
+  <path d="M222 72L168 186" stroke="#9B6E9A" stroke-width="2.2"/>
+  <!-- Waist Ribbon Tie -->
+  <rect x="142" y="182" width="116" height="14" rx="5" fill="#B585B3" stroke="#8C5E8B" stroke-width="2"/>
+  <path d="M168 194C154 206 146 232 150 250L164 244L174 196Z" fill="#B585B3" stroke="#8C5E8B" stroke-width="2"/>
+  <path d="M172 194C182 212 184 234 180 250L168 242L168 194Z" fill="#C497C2" stroke="#8C5E8B" stroke-width="2"/>
+  <!-- Skirt Folds -->
+  <path d="M174 202L152 332" stroke="#B487B2" stroke-width="2" opacity="0.6"/>
+  <path d="M204 202L208 336" stroke="#B487B2" stroke-width="2" opacity="0.6"/>
+  <path d="M232 202L264 330" stroke="#B487B2" stroke-width="2" opacity="0.6"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="350" rx="95" ry="12" fill="#DCE2EC"/>
+  <!-- Denim Midi Skirt -->
+  <path d="M138 78H262L292 325C292 332 252 338 200 338C148 338 108 332 108 325L138 78Z" fill="#6F94C2" stroke="#4D6F9B" stroke-width="2.5"/>
+  <!-- Waistband -->
+  <path d="M136 74H264L261 102H139L136 74Z" fill="#5D82B0" stroke="#4D6F9B" stroke-width="2.5"/>
+  <!-- Belt Loops -->
+  <rect x="155" y="74" width="7" height="28" rx="2" fill="#4D6F9B"/>
+  <rect x="196" y="74" width="8" height="28" rx="2" fill="#4D6F9B"/>
+  <rect x="238" y="74" width="7" height="28" rx="2" fill="#4D6F9B"/>
+  <!-- Top Button -->
+  <circle cx="200" cy="88" r="5" fill="#E6C396" stroke="#9F7848" stroke-width="1.5"/>
+  <!-- Front Seam & Slit -->
+  <line x1="200" y1="102" x2="200" y2="255" stroke="#4D6F9B" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M200 255L193 338H207L200 255Z" fill="#F5F6F8"/>
+  <path d="M193 338L200 255L207 338" stroke="#4D6F9B" stroke-width="2"/>
+  <!-- Pockets -->
+  <path d="M138 106C148 130 162 140 176 142" stroke="#E5C59A" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M262 106C252 130 238 140 224 142" stroke="#E5C59A" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- Subtle denim highlight -->
+  <path d="M155 130L142 308" stroke="#8EB1DC" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <path d="M245 130L258 308" stroke="#8EB1DC" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+</svg>
